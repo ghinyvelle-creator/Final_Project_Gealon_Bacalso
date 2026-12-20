@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Durdas Desserts | Start the Feast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Durdas Desserts home"><span
+        class="brand-mark">D</span><span>DURDAS<br><small>DESSERTS</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="#about">About
+        us</a><a href="#contact">Contact us</a>
+    </nav>
+    <div class="header-actions">
+      <span id="userGreeting" class="user-greeting"></span>
+      <button class="btn btn-small" id="authButton">Sign in</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A little sweetness goes a long way</p>
+        <h1>For the hearts that<br>find comfort in the<br>sweetest things.</h1>
+        <p class="hero-copy">Homemade desserts, made with care and a little piece of home.</p>
+        <a class="btn" href="#products">Order now</a>
+        <p class="location-pill">⌖ Mogbongcogon, Banaybanay</p>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-copy">
+        <p class="eyebrow">Our story</p>
+        <h2>About Us</h2>
+        <p>We are a home-grown dessert shop in Mogbongcogon, built on one simple belief: the sweetest things make the
+          hardest days softer. From our signature fig pancakes to freshly baked cakes, brownies, and pastries, every
+          treat is made with real ingredients, patience, and a lot of heart.</p>
+        <p>Whether you're craving a warm plate of pancakes on a slow morning or planning a birthday, wedding, or family
+          gathering, we're here to make it memorable. We offer custom cakes, personalized dessert orders, and dessert
+          catering designed around your taste, your theme, and your budget.</p>
+        <p>We also love using local flavors like ube, mango, cacao, and langka, giving each dessert a taste that feels
+          familiar and special at the same time.</p>
+      </div>
+      <div class="about-images">
+        <div class="photo photo-one" role="img" aria-label="Chocolate pancakes"></div>
+        <div class="photo photo-two" role="img" aria-label="Homemade cake"></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Made for every occasion</p>
+          <h2>Our Services</h2>
+        </div>
+        <p>Thoughtful treats, from everyday cravings to once-in-a-lifetime celebrations.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span>01</span>
+          <h3>Custom Cakes</h3>
+          <p>Cakes designed around your theme, flavor, and occasion.</p>
+        </article>
+        <article class="service-card"><span>02</span>
+          <h3>Event Catering</h3>
+          <p>Dessert selections for parties, weddings, and special occasions.</p>
+        </article>
+        <article class="service-card"><span>03</span>
+          <h3>Pre-orders</h3>
+          <p>Reserve your favorites ahead of time for any occasion.</p>
+        </article>
+        <article class="service-card"><span>04</span>
+          <h3>Delivery & Pick-up</h3>
+          <p>Convenient options to enjoy your favorite desserts.</p>
+        </article>
+        <article class="service-card"><span>05</span>
+          <h3>Dessert Boxes</h3>
+          <p>Beautifully arranged assortments of sweet treats, perfect for gifting.</p>
+        </article>
+        <article class="service-card"><span>06</span>
+          <h3>Party Packages</h3>
+          <p>Complete dessert sets for memorable celebrations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Freshly made, lovingly shared</p>
+          <h2>Product List</h2>
+        </div><button class="cart-button" id="openCart">🛒 <span id="cartCount">0</span></button>
+      </div>
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="All">All</button><button class="tab"
+          data-category="Pancakes">Pancakes</button><button class="tab" data-category="Cakes">Cakes</button><button
+          class="tab" data-category="Cupcakes & Brownies">Cupcakes & Brownies</button><button class="tab"
+          data-category="Dessert Boxes">Dessert Boxes / Catering & Packages</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="media-section">
+      <div>
+        <p class="eyebrow">A moment of sweetness</p>
+        <h2>Take a little break.</h2>
+        <p>Play a song while you browse our treats. Add your own MP3 file to the assets folder to use your preferred
+          music.</p>
+      </div>
+      <div class="player">
+        <div class="player-icon">♫</div>
+        <div class="player-info"><strong>Durdas Dessert Mood</strong><small>Your playlist, your sweet
+            moment</small><audio controls preload="none" id="musicPlayer">
+            <source src="assets/your-song.mp3" type="audio/mpeg">Your browser does not support audio.
+          </audio></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">We'd love to hear from you</p>
+      <h2>Contact Us</h2>
+      <div class="contact-panel">
+        <div class="contact-details">
+          <p><b>Name</b><br>Dsserts</p>
+          <p><b>Email</b><br><a href="mailto:durdasdesserts@gmail.com">durdasdesserts@gmail.com</a></p>
+          <p><b>Contact number</b><br><a href="tel:09972085772">09972085772</a></p>
+          <p><b>Location</b><br>Mogbongcogon, Banaybanay, Davao Oriental</p>
+        </div>
+        <form id="contactForm" class="contact-form"><label for="contactName">Your name</label><input id="contactName"
+            required placeholder="Enter your name"><label for="contactEmail">Email address</label><input
+            id="contactEmail" type="email" required placeholder="you@example.com"><label
+            for="contactMessage">Message</label><textarea id="contactMessage" required
+            placeholder="Write your message here..."></textarea><button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span
+        class="brand-mark">D</span><span>DURDAS<br><small>DESSERTS</small></span></a>
+    <p>Made with care in Banaybanay. © 2026 Durdas Desserts.</p><a href="#home">Back to top ↑</a>
+  </footer>
+
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal auth-modal"><button class="close-modal" data-close="authModal">×</button>
+      <p class="eyebrow">Welcome to Durdas</p>
+      <h2 id="authTitle">Sign in</h2>
+      <form id="authForm"><label>Email</label><input id="authEmail" type="email" required
+          placeholder="Email"><label>Password</label><input id="authPassword" type="password" minlength="4" required
+          placeholder="Password"><button class="btn full" type="submit" id="authSubmit">Continue</button></form>
+      <p class="switch-auth" id="switchAuth">New to Durdas? <button type="button">Create an account</button></p><small
+        class="demo-note">Demo sign-in only. Do not use a real or sensitive password.</small>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="cartModal">
+    <div class="modal cart-modal"><button class="close-modal" data-close="cartModal">×</button>
+      <p class="eyebrow">Your selections</p>
+      <h2>Shopping Cart</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">₱0</strong></div><button class="btn full"
+        id="goCheckout">Proceed to checkout</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="checkoutModal">
+    <div class="modal checkout-modal"><button class="close-modal" data-close="checkoutModal">×</button>
+      <p class="eyebrow">Almost there</p>
+      <h2>Checkout</h2>
+      <form id="checkoutForm">
+        <div class="checkout-layout">
+          <div><label>Full name</label><input id="buyerName" required placeholder="Your full name"><label>Delivery
+              address</label><textarea id="buyerAddress" required
+              placeholder="House number, street, barangay..."></textarea><label>Contact number</label><input
+              id="buyerPhone" required inputmode="tel" placeholder="09XXXXXXXXX"><label>Order notes
+              <small>(optional)</small></label><textarea id="orderNotes"
+              placeholder="Cake message, preferred delivery time..."></textarea></div>
+          <div class="payment-box">
+            <h3>Payment method</h3><label class="payment-option"><input type="radio" name="payment"
+                value="Cash on Delivery" checked><span><b>Cash on Delivery</b><small>Pay when your order
+                  arrives.</small></span></label><label class="payment-option"><input type="radio" name="payment"
+                value="GCash"><span><b>GCash</b><small>Payment instructions will be confirmed by the
+                  shop.</small></span></label><label class="payment-option"><input type="radio" name="payment"
+                value="Bank Transfer"><span><b>Bank Transfer</b><small>Transfer details will be provided after order
+                  confirmation.</small></span></label>
+            <div class="secure-note">🔒 No payment is collected on this demo website.</div>
+          </div>
+        </div>
+        <div class="checkout-summary"><span>Order total</span><strong id="checkoutTotal">₱0</strong></div><button
+          class="btn full" type="submit">Place order</button>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
